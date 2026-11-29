@@ -7,3 +7,6 @@ Compared Dependency-Track, DefectDojo, OSV-Scanner, Grype and GUAC using public 
 
 ## Product decision 001
 Founder selected C: independent security decision platform integrating existing tools, conditional on validating unmet user needs. Recorded ADR-001 and aligned README, product brief, design and decision index. Audience, scope, integrations, authorization policy and architecture remain open. No runtime tests apply. PR #1 remains open. Next: identify the initial target user and concrete problem to validate.
+
+## Product decision 002
+Founder selected B: small and medium development teams as the primary audience, without excluding individual use. Recorded ADR-002 and aligned README, product brief and decision index. Specific needs, personas, tenancy, authorization and MVP remain open. IU is a candidate pilot, not authorized for live scanning or deployment. No demand validation or runtime tests performed. PR #1 remains open. Next: define the initial input/integration boundary.
