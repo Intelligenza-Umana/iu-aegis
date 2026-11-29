@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product positioning, primary audience, integrated acquisition, ecosystem-independent model, evidence reconciliation, contextual risk assessment, risk-based governance, decision reassessment and optional AI assistance accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
+Status: ten product-direction decisions accepted; detailed requirements and technical design remain open. See the [decision index](decisions/README.md).
 
 ## Product positioning (accepted)
 An independent evidence-centered security decision platform integrating existing tools rather than recreating a general-purpose scanner. The direction is conditional on validating unmet user needs; existing tools already support related workflows. See [ADR-001](decisions/ADR-001-product-positioning.md).
@@ -37,8 +37,8 @@ Acquire authorized dependency inventory and advisory data → normalize identifi
 
 The approved direction is deterministic software for enforceable rules, AI assistance where useful, and explicit human judgment after AI analysis before consequential decisions. Human approval is not proof of truth or safety. No automatic approval if review is unavailable.
 
-## First vertical slice (proposal)
-One synthetic dependency inventory and a small set of synthetic or public advisories; match affected versions, distinguish non-applicable and unknown cases, present evidence and require a human decision before recording a mitigation plan.
+## Incremental MVP (accepted)
+Start with a narrow manual evidence core, then a complete manual decision workflow, time/event reassessment, external integrations and optional AI. Use synthetic or explicitly authorized inputs and validate Maven/npm first. Evidence-only increments and incomplete exception controls are not production security products. No release dates or version numbers are committed. See [ADR-010](decisions/ADR-010-incremental-vertical-mvp.md).
 
 ## Example scenarios (proposed)
 - A known affected version produces a traceable candidate finding.
