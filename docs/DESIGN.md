@@ -1,6 +1,6 @@
 # Domain and architecture exploration
 
-Status: open, no implementation contract.
+Status: open, no implementation contract. See [sector and architecture research](ARCHITECTURE_RESEARCH.md) for existing solutions, product alternatives and proposed comparison scenarios; no architecture selected.
 
 Candidate domain vocabulary: ProjectInventory, Dependency, Advisory, ApplicabilityFinding, Evidence, AnalysisRun, ReviewDecision, MitigationPlan. These are discussion terms, not approved entities, tables or classes.
 
