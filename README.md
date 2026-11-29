@@ -6,6 +6,8 @@ Open-source cybersecurity intelligence platform for vulnerability monitoring, de
 
 AEGIS is intended to be an independent security decision platform integrating existing detection tools, rather than a new general-purpose scanner. This direction remains subject to validation of user need; see [ADR-001](docs/decisions/ADR-001-product-positioning.md).
 
+The primary audience is small and medium software development teams, without excluding individual developers. See [ADR-002](docs/decisions/ADR-002-primary-audience.md).
+
 **Status: early exploration / documentation only.** No application, API, deployment or release exists yet. The initial direction is agreed; detailed requirements and architecture are open to discussion.
 
 ## Start here
