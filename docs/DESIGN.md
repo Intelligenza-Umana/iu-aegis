@@ -14,6 +14,8 @@ Contextual risk assessment is accepted ([ADR-006](decisions/ADR-006-contextual-r
 
 Risk-based governance is accepted ([ADR-007](decisions/ADR-007-risk-based-governance.md)): enforce scoped authorization and policy-dependent independent human review, with no administrator or AI bypass. Consider identity assurance, policy change controls and pending decisions when required reviewers are missing. Exact role matrix and policy mechanisms remain open.
 
+Time- and event-driven reassessment is accepted ([ADR-008](decisions/ADR-008-decision-reassessment.md)): preserve decision history, evaluate expiry and material changes, and distinguish reassessment from renewed authorization or verified remediation. Consider versioned evidence and policy references, idempotency and concurrent renewal checks; exact lifecycle states, scheduling and technical mechanisms remain open.
+
 Candidate domain vocabulary: ProjectInventory, Dependency, Advisory, ApplicabilityFinding, Evidence, AnalysisRun, ReviewDecision, MitigationPlan. These are discussion terms, not approved entities, tables or classes.
 
 Explore the relationships, ownership, identifiers, provenance, lifecycle transitions, authorization boundaries and business invariants before defining database tables. Separate proposed, approved and rejected states; design explicit error and correction paths. Consider a modular monolith versus alternatives; compare maintainability, operational cost, transactions and failure isolation. Candidate stack from brainstorming: Java/Spring Boot, PostgreSQL, Angular, REST/OpenAPI and Docker; none selected yet. AI integration should be replaceable if adopted.
