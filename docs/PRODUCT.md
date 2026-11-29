@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product positioning, primary audience, integrated acquisition and ecosystem-independent model accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
+Status: product positioning, primary audience, integrated acquisition, ecosystem-independent model and evidence reconciliation accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
 
 ## Product positioning (accepted)
 An independent evidence-centered security decision platform integrating existing tools rather than recreating a general-purpose scanner. The direction is conditional on validating unmet user needs; existing tools already support related workflows. See [ADR-001](decisions/ADR-001-product-positioning.md).
@@ -16,6 +16,9 @@ Accept authorized SBOMs and scanner results through manual imports and external 
 
 ## Ecosystem scope (accepted)
 Use an ecosystem-independent core model and standard inventory interchange such as CycloneDX SBOM, with incremental ecosystem-specific adapters. Initial validation is limited to Maven and npm. Unsupported ecosystems or ambiguous versions must not imply safety; format versions, matching contracts and exact adapter implementations remain open. See [ADR-004](decisions/ADR-004-ecosystem-independent-model.md).
+
+## Evidence reconciliation (accepted)
+Preserve security observations, their provenance, freshness and scope; evaluate applicability and evidence quality before reconciling them. Distinguish shared upstream sources from independent corroboration. Unresolved conflicts require human review. Missing, stale or unsupported evidence and absent scanner findings must not imply safety. See [ADR-005](decisions/ADR-005-evidence-reconciliation.md).
 
 ## Proposed workflow
 Acquire authorized dependency inventory and advisory data → normalize identifiers and versions → deterministic applicability checks → optionally explain findings with AI → human triage and decision → record mitigation or justified deferral → reassess when evidence changes.
@@ -36,7 +39,7 @@ No active scanning of third-party systems, exploitation, automatic patching, gua
 
 ## Questions for the founder
 - Which SBOM format versions, identity rules and adapter contracts should the Maven/npm validation use?
-- Which advisory sources and version-range rules are authoritative?
+- Which advisory-source policies, version-range rules, evidence quality criteria and reconciliation rules should be adopted?
 - How are applicability, severity, exposure and business risk distinguished?
 - Who approves mitigation or risk acceptance, and when must a decision expire?
 - Which dependency metadata can be stored, and how is sensitive inventory protected?
