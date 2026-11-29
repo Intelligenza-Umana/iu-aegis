@@ -11,6 +11,7 @@ No application or runnable test suite exists. Use synthetic fixtures before conn
 - AI boundary: malformed, unsupported, unavailable or adversarial input/output cannot bypass deterministic rules or human review.
 - Workflow tests: unauthorized approval denied; rejected and pending items cannot be published or executed; changes to approved evidence require appropriate re-review.
 - Governance: propose tests for scoped permissions, required independent review, missing reviewers, same-person alternate accounts, admin/AI bypass, policy and role manipulation, stale approvals and cross-project access (ADR-007).
+- Decision reassessment: propose expiry, material and irrelevant evidence updates, changed inventory and policy, duplicate/out-of-order triggers, missing reviewers, stale approvals and concurrent renewal tests. Verify historical traceability, no implicit renewal and no automatic remediation assertion (ADR-008).
 - Accessibility: keyboard-only use, clear labels and focus, error messages, contrast and responsive behavior; test when UI exists.
 - Security: threat model, dependency review, data minimization, secret handling and private reporting. High-risk changes need independent review before stable release.
 - Performance: baseline representative data sizes and timings before targets are set.
