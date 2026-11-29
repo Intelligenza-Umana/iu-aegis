@@ -2,6 +2,8 @@
 
 Status: open, no implementation contract. See [sector and architecture research](ARCHITECTURE_RESEARCH.md) for existing solutions, product alternatives and proposed comparison scenarios; no architecture selected.
 
+The accepted product direction is an independent security decision layer integrating established detection tools ([ADR-001](decisions/ADR-001-product-positioning.md)); concrete boundaries, adapters and deployment architecture remain open.
+
 Candidate domain vocabulary: ProjectInventory, Dependency, Advisory, ApplicabilityFinding, Evidence, AnalysisRun, ReviewDecision, MitigationPlan. These are discussion terms, not approved entities, tables or classes.
 
 Explore the relationships, ownership, identifiers, provenance, lifecycle transitions, authorization boundaries and business invariants before defining database tables. Separate proposed, approved and rejected states; design explicit error and correction paths. Consider a modular monolith versus alternatives; compare maintainability, operational cost, transactions and failure isolation. Candidate stack from brainstorming: Java/Spring Boot, PostgreSQL, Angular, REST/OpenAPI and Docker; none selected yet. AI integration should be replaceable if adopted.
