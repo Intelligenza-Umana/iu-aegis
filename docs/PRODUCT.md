@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product positioning, primary audience, integrated acquisition, ecosystem-independent model and evidence reconciliation accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
+Status: product positioning, primary audience, integrated acquisition, ecosystem-independent model, evidence reconciliation and contextual risk assessment accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
 
 ## Product positioning (accepted)
 An independent evidence-centered security decision platform integrating existing tools rather than recreating a general-purpose scanner. The direction is conditional on validating unmet user needs; existing tools already support related workflows. See [ADR-001](decisions/ADR-001-product-positioning.md).
@@ -19,6 +19,9 @@ Use an ecosystem-independent core model and standard inventory interchange such 
 
 ## Evidence reconciliation (accepted)
 Preserve security observations, their provenance, freshness and scope; evaluate applicability and evidence quality before reconciling them. Distinguish shared upstream sources from independent corroboration. Unresolved conflicts require human review. Missing, stale or unsupported evidence and absent scanner findings must not imply safety. See [ADR-005](decisions/ADR-005-evidence-reconciliation.md).
+
+## Contextual risk assessment (accepted)
+Keep technical severity, applicability and organizational risk distinct. Consider exposure, reachability, exploitation evidence, impact and mitigation as candidate contextual dimensions. Use explainable deterministic prioritization and authorized human assessment, retaining uncertainty and provenance. No aggregate risk formula or thresholds are approved. See [ADR-006](decisions/ADR-006-contextual-risk-assessment.md).
 
 ## Proposed workflow
 Acquire authorized dependency inventory and advisory data → normalize identifiers and versions → deterministic applicability checks → optionally explain findings with AI → human triage and decision → record mitigation or justified deferral → reassess when evidence changes.
@@ -40,7 +43,7 @@ No active scanning of third-party systems, exploitation, automatic patching, gua
 ## Questions for the founder
 - Which SBOM format versions, identity rules and adapter contracts should the Maven/npm validation use?
 - Which advisory-source policies, version-range rules, evidence quality criteria and reconciliation rules should be adopted?
-- How are applicability, severity, exposure and business risk distinguished?
+- Which contextual dimensions, evidence thresholds and prioritization rules should be adopted?
 - Who approves mitigation or risk acceptance, and when must a decision expire?
 - Which dependency metadata can be stored, and how is sensitive inventory protected?
 
