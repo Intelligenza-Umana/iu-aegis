@@ -25,3 +25,6 @@ Founder selected C: contextual risk assessment, distinct risk dimensions, explai
 
 ## Product decision 007
 Founder selected C: risk-based governance with policy-dependent independent human review, no administrator or AI bypass, and pending decisions when required review is unavailable. Recorded ADR-007 and aligned product brief, design, decision index and verification. Candidate roles and review examples are not a finalized permission matrix. Exact risk thresholds, policy ownership, identity assurance and exception lifecycle remain open. No runtime tests executed. PR #1 remains open. Next: define the lifecycle and reassessment of risk acceptance and mitigation decisions.
+
+## Product decision 008
+Founder selected C: time- and event-driven reassessment, retaining decision history and requiring applicable human authorization for renewal. Recorded ADR-008 and aligned product brief, design, decision index and verification. Materiality, lifecycle states, expiry rules, invalidation and scheduling remain open. No event infrastructure selected or runtime tests executed. PR #1 remains open. Next: define the optional AI boundary and the smallest independently useful vertical slice.
