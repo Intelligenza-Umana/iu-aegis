@@ -18,6 +18,8 @@ Time- and event-driven reassessment is accepted ([ADR-008](decisions/ADR-008-dec
 
 Optional, replaceable AI assistance is accepted ([ADR-009](decisions/ADR-009-optional-ai-assistance.md)). Preserve a complete manual workflow and deterministic enforcement; isolate any provider integration, treat outputs as untrusted proposals, and design data minimization and authorized outbound access. Provider and adapter contracts remain open.
 
+The incremental MVP direction is accepted ([ADR-010](decisions/ADR-010-incremental-vertical-mvp.md)): evidence, decisions, reassessment, external ingestion and optional AI. First establish a complete isolated manual workflow; unfinished decision validity controls cannot authorize real risk exceptions. Domain model and technology selection remain open pending comparative evidence.
+
 Candidate domain vocabulary: ProjectInventory, Dependency, Advisory, ApplicabilityFinding, Evidence, AnalysisRun, ReviewDecision, MitigationPlan. These are discussion terms, not approved entities, tables or classes.
 
 Explore the relationships, ownership, identifiers, provenance, lifecycle transitions, authorization boundaries and business invariants before defining database tables. Separate proposed, approved and rejected states; design explicit error and correction paths. Consider a modular monolith versus alternatives; compare maintainability, operational cost, transactions and failure isolation. Candidate stack from brainstorming: Java/Spring Boot, PostgreSQL, Angular, REST/OpenAPI and Docker; none selected yet. AI integration must remain optional and replaceable if implemented.
