@@ -13,3 +13,6 @@ Founder selected B: small and medium development teams as the primary audience, 
 
 ## Product decision 003
 Founder selected B: integrated platform, manual imports first and progressively external REST API and CI/CD ingestion. Direct scanner execution and scan scheduling are outside the initial direction. Recorded ADR-003 and aligned product brief, design, decision index and verification. Specific formats, ecosystems, connectors, authentication and MVP details remain open. No live integrations or tests executed. PR #1 remains open. Next: choose the first supported input format and ecosystem.
+
+## Product decision 004
+Founder selected C: ecosystem-independent domain and standard inventory interchange with incremental adapters, initial validation limited to Maven and npm. Recorded ADR-004 and aligned product brief, design, decision index and verification. Exact formats, versions, package identity rules, matching libraries and adapters remain open. No runtime or compatibility tests executed. PR #1 remains open. Next: define the authority and reconciliation of vulnerability observations.
