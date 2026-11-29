@@ -1,6 +1,9 @@
 # Product brief
 
-Status: proposed detail, for founder and community review. This is not a requirements baseline.
+Status: product positioning accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
+
+## Product positioning (accepted)
+An independent evidence-centered security decision platform integrating existing tools rather than recreating a general-purpose scanner. The direction is conditional on validating unmet user needs; existing tools already support related workflows. See [ADR-001](decisions/ADR-001-product-positioning.md).
 
 ## Problem
 Development teams need to distinguish relevant security advisories from irrelevant or ambiguous alerts and record accountable mitigation decisions.
