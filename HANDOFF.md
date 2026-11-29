@@ -10,3 +10,6 @@ Founder selected C: independent security decision platform integrating existing 
 
 ## Product decision 002
 Founder selected B: small and medium development teams as the primary audience, without excluding individual use. Recorded ADR-002 and aligned README, product brief and decision index. Specific needs, personas, tenancy, authorization and MVP remain open. IU is a candidate pilot, not authorized for live scanning or deployment. No demand validation or runtime tests performed. PR #1 remains open. Next: define the initial input/integration boundary.
+
+## Product decision 003
+Founder selected B: integrated platform, manual imports first and progressively external REST API and CI/CD ingestion. Direct scanner execution and scan scheduling are outside the initial direction. Recorded ADR-003 and aligned product brief, design, decision index and verification. Specific formats, ecosystems, connectors, authentication and MVP details remain open. No live integrations or tests executed. PR #1 remains open. Next: choose the first supported input format and ecosystem.
