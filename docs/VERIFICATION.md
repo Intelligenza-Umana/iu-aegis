@@ -2,6 +2,7 @@
 
 No application or runnable test suite exists. Use synthetic fixtures before connecting external data. For the agreed vertical slice, specify expected and actual results, commands, versions and limitations.
 
+- MVP gates: verify the manual evidence/decision workflow before adding external integrations or AI. Incomplete reassessment or authorization controls prohibit real risk-exception use; demonstrate with synthetic data (ADR-010).
 - Domain tests: normal, invalid, duplicate, contradictory and unknown cases as relevant.
 - Integration tests: persistence, atomic transitions, retries, rollback and idempotency; authorize before reading or writing.
 - Acquisition: propose manual and automated import cases, malformed/unsupported input, duplicate deliveries, scoped authorization, stale/conflicting observations and integration failures. No automated scan execution or decision bypass (ADR-003).
