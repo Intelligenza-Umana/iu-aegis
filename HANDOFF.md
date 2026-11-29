@@ -22,3 +22,6 @@ Founder selected C: evidence-based reconciliation preserving observations and pr
 
 ## Product decision 006
 Founder selected C: contextual risk assessment, distinct risk dimensions, explainable deterministic prioritization and reasoned authorized human assessment. Recorded ADR-006 and aligned product brief, design, decision index and verification. Exact dimensions, thresholds, policies and override authority remain open. No scoring model calibrated or runtime tests executed. PR #1 remains open. Next: define risk-decision authority and independence proportionate to team size and consequence.
+
+## Product decision 007
+Founder selected C: risk-based governance with policy-dependent independent human review, no administrator or AI bypass, and pending decisions when required review is unavailable. Recorded ADR-007 and aligned product brief, design, decision index and verification. Candidate roles and review examples are not a finalized permission matrix. Exact risk thresholds, policy ownership, identity assurance and exception lifecycle remain open. No runtime tests executed. PR #1 remains open. Next: define the lifecycle and reassessment of risk acceptance and mitigation decisions.
