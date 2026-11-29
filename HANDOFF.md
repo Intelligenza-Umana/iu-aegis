@@ -28,3 +28,6 @@ Founder selected C: risk-based governance with policy-dependent independent huma
 
 ## Product decision 008
 Founder selected C: time- and event-driven reassessment, retaining decision history and requiring applicable human authorization for renewal. Recorded ADR-008 and aligned product brief, design, decision index and verification. Materiality, lifecycle states, expiry rules, invalidation and scheduling remain open. No event infrastructure selected or runtime tests executed. PR #1 remains open. Next: define the optional AI boundary and the smallest independently useful vertical slice.
+
+## Product decision 009
+Founder selected C: optional, replaceable AI assistance with complete independent deterministic/manual workflow, no autonomous scans, patches or approvals, and explicitly authorized sensitive-data disclosure only. Recorded ADR-009 and aligned product brief, design, decision index and verification. No provider, local model support, data policy details or integration selected. No runtime tests executed. PR #1 remains open. Next: define the smallest independently useful vertical slice and defer implementation choices until comparative validation.
