@@ -16,9 +16,11 @@ Risk-based governance is accepted ([ADR-007](decisions/ADR-007-risk-based-govern
 
 Time- and event-driven reassessment is accepted ([ADR-008](decisions/ADR-008-decision-reassessment.md)): preserve decision history, evaluate expiry and material changes, and distinguish reassessment from renewed authorization or verified remediation. Consider versioned evidence and policy references, idempotency and concurrent renewal checks; exact lifecycle states, scheduling and technical mechanisms remain open.
 
+Optional, replaceable AI assistance is accepted ([ADR-009](decisions/ADR-009-optional-ai-assistance.md)). Preserve a complete manual workflow and deterministic enforcement; isolate any provider integration, treat outputs as untrusted proposals, and design data minimization and authorized outbound access. Provider and adapter contracts remain open.
+
 Candidate domain vocabulary: ProjectInventory, Dependency, Advisory, ApplicabilityFinding, Evidence, AnalysisRun, ReviewDecision, MitigationPlan. These are discussion terms, not approved entities, tables or classes.
 
-Explore the relationships, ownership, identifiers, provenance, lifecycle transitions, authorization boundaries and business invariants before defining database tables. Separate proposed, approved and rejected states; design explicit error and correction paths. Consider a modular monolith versus alternatives; compare maintainability, operational cost, transactions and failure isolation. Candidate stack from brainstorming: Java/Spring Boot, PostgreSQL, Angular, REST/OpenAPI and Docker; none selected yet. AI integration should be replaceable if adopted.
+Explore the relationships, ownership, identifiers, provenance, lifecycle transitions, authorization boundaries and business invariants before defining database tables. Separate proposed, approved and rejected states; design explicit error and correction paths. Consider a modular monolith versus alternatives; compare maintainability, operational cost, transactions and failure isolation. Candidate stack from brainstorming: Java/Spring Boot, PostgreSQL, Angular, REST/OpenAPI and Docker; none selected yet. AI integration must remain optional and replaceable if implemented.
 
 Risks: Sensitive inventory exposure; incorrect package/version matching; stale or conflicting advisories; false reassurance; prompt injection; unauthorized scans or changes. Use synthetic fixtures and authorized assets only.
 
