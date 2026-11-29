@@ -37,3 +37,6 @@ Founder authorized proceeding with incremental MVP option B and consolidation/re
 
 ## Bootstrap consolidation check
 Founder authorized consolidation and community research. Before this entry, PR #1 patch checked: documentation-only changes in 28 paths, 78 added relative Markdown link targets resolved, license blob identical to main. No submitted independent review or reported commit statuses at the checked head; external research links not exhaustively audited. No application or runtime suite. No release, live scanning or architecture approval. Next: consolidate through the PR and open research tasks.
+
+## Research backlog established
+PR #1 merged via squash into main at fda71fdedfae0e5f9d6b2d157394f1a2135ef82a. Issues #2–#9 created after checking the repository-wide backlog; #2 and #3 are good first issues. No assignments, experiments or architecture approval. Earlier entries retain historical status. Next: shared synthetic fixtures and pinned comparisons A1–A5, user-need validation and domain/threat model proposals. No runtime tests apply.
