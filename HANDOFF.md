@@ -1,3 +1,6 @@
 # Handoff — 2026-11-29
 
 Owner requested a documentation-first bootstrap. Initial main contained README and Apache-2.0 LICENSE; no application code. This proposed bootstrap defines product intent, candidate scenarios, design questions, contribution and review process. No stack, schema, public deployment or business rule beyond the human-review principle is approved here. No runtime tests apply. Review the bootstrap PR before treating it as merged; next step is founder-led requirements discussion. Do not describe this as a released product.
+
+## Initial sector research — 2026-11-29
+Compared Dependency-Track, DefectDojo, OSV-Scanner, Grype and GUAC using public documentation. Added ARCHITECTURE_RESEARCH.md with standards, three product/architecture alternatives and proposed A1–A7 evaluation scenarios. Existing audit, triage and risk acceptance capabilities overlap substantially with AEGIS; evidence-centered decision layer is a hypothesis, not a confirmed gap. No product option, stack, role policy or architecture approved. No tools installed or tests run, no issues created. PR #1 remains open. Next: founder reviews product positioning, then targeted comparative trials.
