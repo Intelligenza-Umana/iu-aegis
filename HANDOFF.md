@@ -16,3 +16,6 @@ Founder selected B: integrated platform, manual imports first and progressively 
 
 ## Product decision 004
 Founder selected C: ecosystem-independent domain and standard inventory interchange with incremental adapters, initial validation limited to Maven and npm. Recorded ADR-004 and aligned product brief, design, decision index and verification. Exact formats, versions, package identity rules, matching libraries and adapters remain open. No runtime or compatibility tests executed. PR #1 remains open. Next: define the authority and reconciliation of vulnerability observations.
+
+## Product decision 005
+Founder selected C: evidence-based reconciliation preserving observations and provenance, accounting for shared upstream sources and requiring human review of unresolved conflicts. Recorded ADR-005 and aligned product brief, design, decision index and verification. Exact source authority, evidence taxonomy, conflict resolution and review rules remain open. No runtime tests executed. PR #1 remains open. Next: define the separation between applicability, exposure, severity and organizational risk.
