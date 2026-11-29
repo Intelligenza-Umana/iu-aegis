@@ -8,6 +8,8 @@ The integrated acquisition boundary is accepted ([ADR-003](decisions/ADR-003-int
 
 An ecosystem-independent core with incremental ecosystem-specific validation is accepted ([ADR-004](decisions/ADR-004-ecosystem-independent-model.md)). Start by validating Maven and npm; separate inventory parsing from demonstrated applicability support. Evaluate standard SBOM and component identifiers, resolved versions, provenance and ecosystem-aware matching; do not assume common version semantics. Exact schemas and adapters remain open.
 
+Evidence-based reconciliation is accepted ([ADR-005](decisions/ADR-005-evidence-reconciliation.md)): preserve distinct observations and provenance, assess their scope and applicability, identify shared upstream evidence and route unresolved conflicts to human review. Separate observations, assessments and decisions; exact entities and rules remain open.
+
 Candidate domain vocabulary: ProjectInventory, Dependency, Advisory, ApplicabilityFinding, Evidence, AnalysisRun, ReviewDecision, MitigationPlan. These are discussion terms, not approved entities, tables or classes.
 
 Explore the relationships, ownership, identifiers, provenance, lifecycle transitions, authorization boundaries and business invariants before defining database tables. Separate proposed, approved and rejected states; design explicit error and correction paths. Consider a modular monolith versus alternatives; compare maintainability, operational cost, transactions and failure isolation. Candidate stack from brainstorming: Java/Spring Boot, PostgreSQL, Angular, REST/OpenAPI and Docker; none selected yet. AI integration should be replaceable if adopted.
