@@ -7,6 +7,7 @@ No application or runnable test suite exists. Use synthetic fixtures before conn
 - Acquisition: propose manual and automated import cases, malformed/unsupported input, duplicate deliveries, scoped authorization, stale/conflicting observations and integration failures. No automated scan execution or decision bypass (ADR-003).
 - Ecosystem compatibility: propose separate Maven and npm fixtures, version-boundary and identity collision cases, unsupported ecosystems, missing resolved versions and contradictory observations. Distinguish parse support from verified applicability support (ADR-004).
 - Evidence reconciliation: propose shared upstream-source, advisory alias, contradictory assessment, mismatched scope/version, stale evidence, absent finding and reviewed resolution cases. Verify provenance retention and no automatic safe verdict for unresolved or missing evidence (ADR-005).
+- Contextual risk: propose identical-severity/different-context cases, unknown or stale evidence, reproducibility under a pinned policy, unauthorized overrides and changed risk context; preserve original observations and uncertainty (ADR-006).
 - AI boundary: malformed, unsupported, unavailable or adversarial input/output cannot bypass deterministic rules or human review.
 - Workflow tests: unauthorized approval denied; rejected and pending items cannot be published or executed; changes to approved evidence require appropriate re-review.
 - Accessibility: keyboard-only use, clear labels and focus, error messages, contrast and responsive behavior; test when UI exists.
