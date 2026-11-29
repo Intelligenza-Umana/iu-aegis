@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product positioning, primary audience, integrated acquisition, ecosystem-independent model, evidence reconciliation, contextual risk assessment and risk-based governance accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
+Status: product positioning, primary audience, integrated acquisition, ecosystem-independent model, evidence reconciliation, contextual risk assessment, risk-based governance and decision reassessment accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
 
 ## Product positioning (accepted)
 An independent evidence-centered security decision platform integrating existing tools rather than recreating a general-purpose scanner. The direction is conditional on validating unmet user needs; existing tools already support related workflows. See [ADR-001](decisions/ADR-001-product-positioning.md).
@@ -26,6 +26,9 @@ Keep technical severity, applicability and organizational risk distinct. Conside
 ## Risk-based governance (accepted)
 Authorization and independent review requirements depend on the nature and consequences of each decision. Routine analysis and proposals can be individual when policy permits; consequential decisions requiring independent review cannot be self-approved or bypassed by administrators or AI. Missing required reviewers leave decisions pending. Exact roles, thresholds and policy change controls remain open. See [ADR-007](decisions/ADR-007-risk-based-governance.md).
 
+## Decision reassessment (accepted)
+Reassess security decisions at applicable expiry and when material evidence, inventory, exposure or policy changes alter their basis. Preserve previous decisions and their rationale. Expired exceptions cannot silently remain effective; renewed consequential decisions require applicable human authorization. Exact triggers, materiality, expiry rules and invalidation mechanics remain open. See [ADR-008](decisions/ADR-008-decision-reassessment.md).
+
 ## Proposed workflow
 Acquire authorized dependency inventory and advisory data → normalize identifiers and versions → deterministic applicability checks → optionally explain findings with AI → human triage and decision → record mitigation or justified deferral → reassess when evidence changes.
 
@@ -47,7 +50,7 @@ No active scanning of third-party systems, exploitation, automatic patching, gua
 - Which SBOM format versions, identity rules and adapter contracts should the Maven/npm validation use?
 - Which advisory-source policies, version-range rules, evidence quality criteria and reconciliation rules should be adopted?
 - Which contextual dimensions, evidence thresholds and prioritization rules should be adopted?
-- Which decision categories, authorization scopes and independent review thresholds should policy enforce, and when must exceptions expire?
+- Which decision categories, authorization scopes and independent review thresholds should policy enforce, and which concrete expiry and invalidation rules should apply?
 - Which dependency metadata can be stored, and how is sensitive inventory protected?
 
 Validate user need and existing alternatives before expanding scope. Record answers as decisions; do not treat these examples as approved contracts.
