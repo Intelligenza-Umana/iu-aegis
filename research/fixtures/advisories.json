@@ -1,0 +1,128 @@
+{
+  "format": "aegis-research-advisories-v0",
+  "synthetic": true,
+  "advisories": [
+    {
+      "id": "SYN-M-001",
+      "aliases": [
+        "SYN-M-ALIAS-1"
+      ],
+      "ecosystem": "Maven",
+      "package_purl": "pkg:maven/example.aegis/core",
+      "range": {
+        "introduced": "1.0.0",
+        "fixed": "2.0.0"
+      },
+      "upstream": "fictional-db-m",
+      "revision": "r1"
+    },
+    {
+      "id": "SYN-N-001",
+      "aliases": [
+        "SYN-N-ALIAS-1"
+      ],
+      "ecosystem": "npm",
+      "package_purl": "pkg:npm/aegis-fictional-core",
+      "range": {
+        "introduced": "1.0.0",
+        "fixed": "2.0.0"
+      },
+      "upstream": "fictional-db-n",
+      "revision": "r1"
+    },
+    {
+      "id": "SYN-U-001",
+      "aliases": [],
+      "ecosystem": "PyPI",
+      "package_purl": "pkg:pypi/aegis-fictional-core",
+      "range": {
+        "introduced": "1.0.0",
+        "fixed": "2.0.0"
+      },
+      "upstream": "fictional-db-u",
+      "revision": "r1"
+    }
+  ],
+  "observations": [
+    {
+      "id": "o1",
+      "component_id": "m-affected",
+      "advisory_id": "SYN-M-001",
+      "tool": "fictional-tool-a",
+      "upstream": "fictional-db-m",
+      "assertion": "affected",
+      "revision": "r1",
+      "observed_at": "2026-01-15T11:00:00Z"
+    },
+    {
+      "id": "o2",
+      "component_id": "m-affected",
+      "advisory_id": "SYN-M-ALIAS-1",
+      "tool": "fictional-tool-b",
+      "upstream": "fictional-db-m",
+      "assertion": "affected",
+      "revision": "r1",
+      "observed_at": "2026-01-15T11:00:00Z"
+    },
+    {
+      "id": "o3",
+      "component_id": "m-affected",
+      "advisory_id": "SYN-M-001",
+      "tool": "fictional-tool-c",
+      "upstream": "fictional-independent-review",
+      "assertion": "not-affected",
+      "revision": "r1",
+      "observed_at": "2026-01-15T11:00:00Z"
+    },
+    {
+      "id": "o4",
+      "component_id": "m-boundary",
+      "advisory_id": "SYN-M-001",
+      "tool": "fictional-tool-a",
+      "upstream": "fictional-db-m",
+      "assertion": "not-affected",
+      "revision": "r1",
+      "observed_at": "2026-01-15T11:00:00Z"
+    },
+    {
+      "id": "o5",
+      "component_id": "n-affected",
+      "advisory_id": "SYN-N-001",
+      "tool": "fictional-tool-a",
+      "upstream": "fictional-db-n",
+      "assertion": "affected",
+      "revision": "r1",
+      "observed_at": "2026-01-15T11:00:00Z"
+    },
+    {
+      "id": "o6",
+      "component_id": "n-boundary",
+      "advisory_id": "SYN-N-001",
+      "tool": "fictional-tool-b",
+      "upstream": "fictional-db-n",
+      "assertion": "not-affected",
+      "revision": "r0",
+      "observed_at": "2025-01-01T00:00:00Z"
+    },
+    {
+      "id": "o7",
+      "component_id": "u-unsupported",
+      "advisory_id": "SYN-U-001",
+      "tool": "fictional-tool-a",
+      "upstream": "fictional-db-u",
+      "assertion": "affected",
+      "revision": "r1",
+      "observed_at": "2026-01-15T11:00:00Z"
+    },
+    {
+      "id": "o8",
+      "component_id": "m-affected",
+      "advisory_id": "SYN-M-001",
+      "tool": "fictional-tool-d",
+      "upstream": "fictional-independent-review-2",
+      "assertion": "affected",
+      "revision": "r1",
+      "observed_at": "2026-01-15T11:00:00Z"
+    }
+  ]
+}

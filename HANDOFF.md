@@ -40,3 +40,7 @@ Founder authorized consolidation and community research. Before this entry, PR #
 
 ## Research backlog established
 PR #1 merged via squash into main at fda71fdedfae0e5f9d6b2d157394f1a2135ef82a. Issues #2–#9 created after checking the repository-wide backlog; #2 and #3 are good first issues. No assignments, experiments or architecture approval. Earlier entries retain historical status. Next: shared synthetic fixtures and pinned comparisons A1–A5, user-need validation and domain/threat model proposals. No runtime tests apply.
+
+## Evidence-core research baseline (proposed)
+
+Prepared fictional Maven/npm inventories, advisory observations, and a separate A1–A3 oracle; checked unique IDs and references. Added a readiness proposal mapping the first M3a slice to existing M1/M2 issues. No scanner, matching implementation, application, user validation, architecture selection or real security assessment performed. Next: review fixtures and run pinned comparisons; validate needs and domain/threat model before authorizing product implementation.

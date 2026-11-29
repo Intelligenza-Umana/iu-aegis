@@ -1,0 +1,141 @@
+{
+  "format": "aegis-research-oracle-v0",
+  "synthetic": true,
+  "policy_assumptions": [
+    "Use the fixed synthetic as_of timestamp. For this fixture only, treat revision r0 as superseded and observations older than 30 days as stale; this is not a production policy.",
+    "For these simple fictional numeric versions the introduced bound is inclusive and fixed bound exclusive. Do not generalize to all Maven/npm versions.",
+    "An applicability result is specific to the named advisory and snapshot, never a project-wide safety verdict."
+  ],
+  "cases": [
+    {
+      "id": "A1-maven-affected-range",
+      "component_id": "m-affected",
+      "advisory_id": "SYN-M-001",
+      "expected": "affected",
+      "dimension": "range-only",
+      "rationale": "1.9.9 is within the fictional [1.0.0, 2.0.0) range; separate from conflicting reconciliation."
+    },
+    {
+      "id": "A1-maven-fixed-boundary",
+      "component_id": "m-boundary",
+      "advisory_id": "SYN-M-001",
+      "expected": "not-affected",
+      "dimension": "range-only",
+      "rationale": "2.0.0 is the excluded fixed bound."
+    },
+    {
+      "id": "A1-npm-affected-range",
+      "component_id": "n-affected",
+      "advisory_id": "SYN-N-001",
+      "expected": "affected",
+      "dimension": "range-only",
+      "rationale": "1.9.9 is within the fictional range."
+    },
+    {
+      "id": "A1-npm-fixed-boundary",
+      "component_id": "n-boundary",
+      "advisory_id": "SYN-N-001",
+      "expected": "not-affected",
+      "dimension": "range-only",
+      "rationale": "2.0.0 is excluded; does not make the stale scanner observation current."
+    },
+    {
+      "id": "A1-missing-maven-version",
+      "component_id": "m-unknown",
+      "advisory_id": "SYN-M-001",
+      "expected": "unknown",
+      "dimension": "range-only",
+      "rationale": "No resolved version."
+    },
+    {
+      "id": "A1-missing-npm-version",
+      "component_id": "n-missing",
+      "advisory_id": "SYN-N-001",
+      "expected": "unknown",
+      "dimension": "range-only",
+      "rationale": "No resolved version."
+    },
+    {
+      "id": "A1-ecosystem-mismatch",
+      "component_id": "n-affected",
+      "advisory_id": "SYN-M-001",
+      "expected": "not-applicable-to-component",
+      "dimension": "identity",
+      "rationale": "Distinct ecosystem and identity; not evidence of general safety."
+    },
+    {
+      "id": "A1-unsupported",
+      "component_id": "u-unsupported",
+      "advisory_id": "SYN-U-001",
+      "expected": "unknown",
+      "dimension": "supported-assessment",
+      "observation_ids": [
+        "o7"
+      ],
+      "rationale": "Unsupported initial ecosystem; preserve the imported claim without claiming verified applicability."
+    },
+    {
+      "id": "A2-alias-lineage",
+      "component_id": "m-affected",
+      "advisory_id": "SYN-M-001",
+      "observation_ids": [
+        "o1",
+        "o2",
+        "o8"
+      ],
+      "expected": "one-advisory-three-observations-two-lineages",
+      "dimension": "provenance",
+      "rationale": "Alias maps to canonical advisory. o1/o2 share an upstream; o8 uses a different lineage. Distinct lineage alone does not establish true independence."
+    },
+    {
+      "id": "A3-conflicting-evidence",
+      "component_id": "m-affected",
+      "advisory_id": "SYN-M-001",
+      "observation_ids": [
+        "o1",
+        "o2",
+        "o3",
+        "o8"
+      ],
+      "expected": "review-required",
+      "dimension": "reconciliation",
+      "rationale": "Contradictory claims preserved; do not resolve by majority count."
+    },
+    {
+      "id": "A3-stale-evidence",
+      "component_id": "n-boundary",
+      "advisory_id": "SYN-N-001",
+      "observation_ids": [
+        "o6"
+      ],
+      "expected": "stale-review-required",
+      "dimension": "observation-freshness",
+      "rationale": "Superseded revision and old timestamp; no current scanner corroboration."
+    },
+    {
+      "id": "A3-explicit-not-affected",
+      "component_id": "m-boundary",
+      "advisory_id": "SYN-M-001",
+      "observation_ids": [
+        "o4"
+      ],
+      "expected": "explicit-not-affected-claim",
+      "dimension": "observation",
+      "rationale": "A scoped assertion exists; distinct from silence."
+    },
+    {
+      "id": "A3-maven-silence",
+      "component_id": "m-silent",
+      "expected": "unknown",
+      "dimension": "observation",
+      "rationale": "No observations; no safety inference."
+    },
+    {
+      "id": "A3-npm-silence",
+      "component_id": "n-silent",
+      "expected": "unknown",
+      "dimension": "observation",
+      "rationale": "No observations; no safety inference."
+    }
+  ]
+}
