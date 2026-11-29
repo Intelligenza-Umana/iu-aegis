@@ -4,3 +4,6 @@ Owner requested a documentation-first bootstrap. Initial main contained README a
 
 ## Initial sector research — 2026-11-29
 Compared Dependency-Track, DefectDojo, OSV-Scanner, Grype and GUAC using public documentation. Added ARCHITECTURE_RESEARCH.md with standards, three product/architecture alternatives and proposed A1–A7 evaluation scenarios. Existing audit, triage and risk acceptance capabilities overlap substantially with AEGIS; evidence-centered decision layer is a hypothesis, not a confirmed gap. No product option, stack, role policy or architecture approved. No tools installed or tests run, no issues created. PR #1 remains open. Next: founder reviews product positioning, then targeted comparative trials.
+
+## Product decision 001
+Founder selected C: independent security decision platform integrating existing tools, conditional on validating unmet user needs. Recorded ADR-001 and aligned README, product brief, design and decision index. Audience, scope, integrations, authorization policy and architecture remain open. No runtime tests apply. PR #1 remains open. Next: identify the initial target user and concrete problem to validate.
