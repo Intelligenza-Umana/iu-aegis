@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product positioning accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
+Status: product positioning and primary audience accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
 
 ## Product positioning (accepted)
 An independent evidence-centered security decision platform integrating existing tools rather than recreating a general-purpose scanner. The direction is conditional on validating unmet user needs; existing tools already support related workflows. See [ADR-001](decisions/ADR-001-product-positioning.md).
@@ -8,8 +8,8 @@ An independent evidence-centered security decision platform integrating existing
 ## Problem
 Development teams need to distinguish relevant security advisories from irrelevant or ambiguous alerts and record accountable mitigation decisions.
 
-## Audience
-Potential users: software developers, maintainers and security reviewers. The primary audience is still to be selected.
+## Audience (accepted)
+Small and medium software development teams, including teams without a dedicated security department, are the primary audience. Individual developers and open-source maintainers remain possible users; enterprise-first complexity is outside the initial target. Specific personas, needs and candidate pilot arrangements require validation. See [ADR-002](decisions/ADR-002-primary-audience.md).
 
 ## Proposed workflow
 Acquire authorized dependency inventory and advisory data → normalize identifiers and versions → deterministic applicability checks → optionally explain findings with AI → human triage and decision → record mitigation or justified deferral → reassess when evidence changes.
