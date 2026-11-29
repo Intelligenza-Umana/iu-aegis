@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product positioning, primary audience and integrated acquisition accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
+Status: product positioning, primary audience, integrated acquisition and ecosystem-independent model accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
 
 ## Product positioning (accepted)
 An independent evidence-centered security decision platform integrating existing tools rather than recreating a general-purpose scanner. The direction is conditional on validating unmet user needs; existing tools already support related workflows. See [ADR-001](decisions/ADR-001-product-positioning.md).
@@ -13,6 +13,9 @@ Small and medium software development teams, including teams without a dedicated
 
 ## Acquisition boundary (accepted)
 Accept authorized SBOMs and scanner results through manual imports and external REST API/CI/CD integrations. Start with manual imports and add automated ingestion incrementally. Scanner execution and scan scheduling are not part of the accepted initial direction. Specific formats, integration contracts and MVP details remain open. See [ADR-003](decisions/ADR-003-integrated-acquisition.md).
+
+## Ecosystem scope (accepted)
+Use an ecosystem-independent core model and standard inventory interchange such as CycloneDX SBOM, with incremental ecosystem-specific adapters. Initial validation is limited to Maven and npm. Unsupported ecosystems or ambiguous versions must not imply safety; format versions, matching contracts and exact adapter implementations remain open. See [ADR-004](decisions/ADR-004-ecosystem-independent-model.md).
 
 ## Proposed workflow
 Acquire authorized dependency inventory and advisory data → normalize identifiers and versions → deterministic applicability checks → optionally explain findings with AI → human triage and decision → record mitigation or justified deferral → reassess when evidence changes.
@@ -32,7 +35,7 @@ One synthetic dependency inventory and a small set of synthetic or public adviso
 No active scanning of third-party systems, exploitation, automatic patching, guaranteed vulnerability coverage, or production integrations in the first experiment.
 
 ## Questions for the founder
-- Which ecosystem and inventory format should the prototype support first?
+- Which SBOM format versions, identity rules and adapter contracts should the Maven/npm validation use?
 - Which advisory sources and version-range rules are authoritative?
 - How are applicability, severity, exposure and business risk distinguished?
 - Who approves mitigation or risk acceptance, and when must a decision expire?
