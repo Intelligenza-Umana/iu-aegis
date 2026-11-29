@@ -10,6 +10,7 @@ No application or runnable test suite exists. Use synthetic fixtures before conn
 - Contextual risk: propose identical-severity/different-context cases, unknown or stale evidence, reproducibility under a pinned policy, unauthorized overrides and changed risk context; preserve original observations and uncertainty (ADR-006).
 - AI boundary: malformed, unsupported, unavailable or adversarial input/output cannot bypass deterministic rules or human review.
 - Workflow tests: unauthorized approval denied; rejected and pending items cannot be published or executed; changes to approved evidence require appropriate re-review.
+- Governance: propose tests for scoped permissions, required independent review, missing reviewers, same-person alternate accounts, admin/AI bypass, policy and role manipulation, stale approvals and cross-project access (ADR-007).
 - Accessibility: keyboard-only use, clear labels and focus, error messages, contrast and responsive behavior; test when UI exists.
 - Security: threat model, dependency review, data minimization, secret handling and private reporting. High-risk changes need independent review before stable release.
 - Performance: baseline representative data sizes and timings before targets are set.
