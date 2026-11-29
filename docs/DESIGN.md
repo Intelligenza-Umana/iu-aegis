@@ -10,6 +10,8 @@ An ecosystem-independent core with incremental ecosystem-specific validation is 
 
 Evidence-based reconciliation is accepted ([ADR-005](decisions/ADR-005-evidence-reconciliation.md)): preserve distinct observations and provenance, assess their scope and applicability, identify shared upstream evidence and route unresolved conflicts to human review. Separate observations, assessments and decisions; exact entities and rules remain open.
 
+Contextual risk assessment is accepted ([ADR-006](decisions/ADR-006-contextual-risk-assessment.md)): separate technical severity, applicability, context and risk decisions. Preserve dimension-level unknowns and evidence; consider versioned deterministic prioritization rules and reasoned human assessments. Exact dimensions, rules and authorization remain open.
+
 Candidate domain vocabulary: ProjectInventory, Dependency, Advisory, ApplicabilityFinding, Evidence, AnalysisRun, ReviewDecision, MitigationPlan. These are discussion terms, not approved entities, tables or classes.
 
 Explore the relationships, ownership, identifiers, provenance, lifecycle transitions, authorization boundaries and business invariants before defining database tables. Separate proposed, approved and rejected states; design explicit error and correction paths. Consider a modular monolith versus alternatives; compare maintainability, operational cost, transactions and failure isolation. Candidate stack from brainstorming: Java/Spring Boot, PostgreSQL, Angular, REST/OpenAPI and Docker; none selected yet. AI integration should be replaceable if adopted.
