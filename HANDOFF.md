@@ -19,3 +19,6 @@ Founder selected C: ecosystem-independent domain and standard inventory intercha
 
 ## Product decision 005
 Founder selected C: evidence-based reconciliation preserving observations and provenance, accounting for shared upstream sources and requiring human review of unresolved conflicts. Recorded ADR-005 and aligned product brief, design, decision index and verification. Exact source authority, evidence taxonomy, conflict resolution and review rules remain open. No runtime tests executed. PR #1 remains open. Next: define the separation between applicability, exposure, severity and organizational risk.
+
+## Product decision 006
+Founder selected C: contextual risk assessment, distinct risk dimensions, explainable deterministic prioritization and reasoned authorized human assessment. Recorded ADR-006 and aligned product brief, design, decision index and verification. Exact dimensions, thresholds, policies and override authority remain open. No scoring model calibrated or runtime tests executed. PR #1 remains open. Next: define risk-decision authority and independence proportionate to team size and consequence.
