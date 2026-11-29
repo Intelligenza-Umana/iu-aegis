@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product positioning and primary audience accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
+Status: product positioning, primary audience and integrated acquisition accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
 
 ## Product positioning (accepted)
 An independent evidence-centered security decision platform integrating existing tools rather than recreating a general-purpose scanner. The direction is conditional on validating unmet user needs; existing tools already support related workflows. See [ADR-001](decisions/ADR-001-product-positioning.md).
@@ -10,6 +10,9 @@ Development teams need to distinguish relevant security advisories from irreleva
 
 ## Audience (accepted)
 Small and medium software development teams, including teams without a dedicated security department, are the primary audience. Individual developers and open-source maintainers remain possible users; enterprise-first complexity is outside the initial target. Specific personas, needs and candidate pilot arrangements require validation. See [ADR-002](decisions/ADR-002-primary-audience.md).
+
+## Acquisition boundary (accepted)
+Accept authorized SBOMs and scanner results through manual imports and external REST API/CI/CD integrations. Start with manual imports and add automated ingestion incrementally. Scanner execution and scan scheduling are not part of the accepted initial direction. Specific formats, integration contracts and MVP details remain open. See [ADR-003](decisions/ADR-003-integrated-acquisition.md).
 
 ## Proposed workflow
 Acquire authorized dependency inventory and advisory data → normalize identifiers and versions → deterministic applicability checks → optionally explain findings with AI → human triage and decision → record mitigation or justified deferral → reassess when evidence changes.
