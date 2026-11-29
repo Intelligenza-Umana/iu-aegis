@@ -1,6 +1,6 @@
 # Product brief
 
-Status: product positioning, primary audience, integrated acquisition, ecosystem-independent model, evidence reconciliation, contextual risk assessment, risk-based governance and decision reassessment accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
+Status: product positioning, primary audience, integrated acquisition, ecosystem-independent model, evidence reconciliation, contextual risk assessment, risk-based governance, decision reassessment and optional AI assistance accepted, remaining detail proposed for founder and community review. This is not a requirements baseline.
 
 ## Product positioning (accepted)
 An independent evidence-centered security decision platform integrating existing tools rather than recreating a general-purpose scanner. The direction is conditional on validating unmet user needs; existing tools already support related workflows. See [ADR-001](decisions/ADR-001-product-positioning.md).
@@ -28,6 +28,9 @@ Authorization and independent review requirements depend on the nature and conse
 
 ## Decision reassessment (accepted)
 Reassess security decisions at applicable expiry and when material evidence, inventory, exposure or policy changes alter their basis. Preserve previous decisions and their rationale. Expired exceptions cannot silently remain effective; renewed consequential decisions require applicable human authorization. Exact triggers, materiality, expiry rules and invalidation mechanics remain open. See [ADR-008](decisions/ADR-008-decision-reassessment.md).
+
+## Optional AI assistance (accepted)
+The full security decision workflow must work without AI or an AI subscription. Optional replaceable AI may explain findings and propose mitigation or further verification; deterministic rules and authorized human decisions remain authoritative. No autonomous scanning, patching or decision approval. External disclosure of sensitive data requires explicit authorization and applicable policy. Local models are a future possibility. See [ADR-009](decisions/ADR-009-optional-ai-assistance.md).
 
 ## Proposed workflow
 Acquire authorized dependency inventory and advisory data → normalize identifiers and versions → deterministic applicability checks → optionally explain findings with AI → human triage and decision → record mitigation or justified deferral → reassess when evidence changes.
