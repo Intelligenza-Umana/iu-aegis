@@ -4,6 +4,7 @@ No application or runnable test suite exists. Use synthetic fixtures before conn
 
 - Domain tests: normal, invalid, duplicate, contradictory and unknown cases as relevant.
 - Integration tests: persistence, atomic transitions, retries, rollback and idempotency; authorize before reading or writing.
+- Acquisition: propose manual and automated import cases, malformed/unsupported input, duplicate deliveries, scoped authorization, stale/conflicting observations and integration failures. No automated scan execution or decision bypass (ADR-003).
 - AI boundary: malformed, unsupported, unavailable or adversarial input/output cannot bypass deterministic rules or human review.
 - Workflow tests: unauthorized approval denied; rejected and pending items cannot be published or executed; changes to approved evidence require appropriate re-review.
 - Accessibility: keyboard-only use, clear labels and focus, error messages, contrast and responsive behavior; test when UI exists.
