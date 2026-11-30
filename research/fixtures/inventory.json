@@ -1,0 +1,70 @@
+{
+  "format": "aegis-research-inventory-v0",
+  "synthetic": true,
+  "as_of": "2026-01-15T12:00:00Z",
+  "projects": [
+    {
+      "id": "maven-demo",
+      "ecosystem": "Maven",
+      "components": [
+        {
+          "id": "m-affected",
+          "purl": "pkg:maven/example.aegis/core@1.9.9",
+          "resolved_version": "1.9.9"
+        },
+        {
+          "id": "m-boundary",
+          "purl": "pkg:maven/example.aegis/core@2.0.0",
+          "resolved_version": "2.0.0"
+        },
+        {
+          "id": "m-unknown",
+          "purl": "pkg:maven/example.aegis/core",
+          "resolved_version": null
+        },
+        {
+          "id": "m-silent",
+          "purl": "pkg:maven/example.aegis/other@1.0.0",
+          "resolved_version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "npm-demo",
+      "ecosystem": "npm",
+      "components": [
+        {
+          "id": "n-affected",
+          "purl": "pkg:npm/aegis-fictional-core@1.9.9",
+          "resolved_version": "1.9.9"
+        },
+        {
+          "id": "n-boundary",
+          "purl": "pkg:npm/aegis-fictional-core@2.0.0",
+          "resolved_version": "2.0.0"
+        },
+        {
+          "id": "n-missing",
+          "purl": "pkg:npm/aegis-fictional-core",
+          "resolved_version": null
+        },
+        {
+          "id": "n-silent",
+          "purl": "pkg:npm/aegis-fictional-other@1.0.0",
+          "resolved_version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "unsupported-demo",
+      "ecosystem": "PyPI",
+      "components": [
+        {
+          "id": "u-unsupported",
+          "purl": "pkg:pypi/aegis-fictional-core@1.9.9",
+          "resolved_version": "1.9.9"
+        }
+      ]
+    }
+  ]
+}
